@@ -1,0 +1,16 @@
+{
+  "name": "pet-shop-website",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@fontsource-variable/figtree": "^5.2.0",
+    "@fontsource/bagel-fat-one": "^5.2.0"
+  },
+  "devDependencies": {
+    "vite": "^7.0.0"
+  }
+}

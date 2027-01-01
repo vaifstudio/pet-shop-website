@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="This week's food and treats for cats, dogs, rabbits and birds." />
+    <meta name="theme-color" content="#0d1f1a" />
+    <title>Pet shop</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23d6f03c'/%3E%3C/svg%3E" />
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body>
+    <header>
+      <p class="name">Pet shop</p>
+      <h1>Everything your pet needs this week</h1>
+    </header>
+
+    <div class="ball">
+      <svg viewBox="0 0 400 400" aria-hidden="true">
+        <circle cx="200" cy="200" r="200" />
+        <path d="M30 42C130 86 270 86 370 42" />
+        <path d="M30 358C130 314 270 314 370 358" />
+      </svg>
+      <p id="hours"></p>
+    </div>
+
+    <main>
+      <h2>On the shelf</h2>
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Product</th>
+            <th scope="col">For your</th>
+            <th scope="col">Price</th>
+          </tr>
+        </thead>
+        <tbody id="products"></tbody>
+      </table>
+    </main>
+  </body>
+</html>
